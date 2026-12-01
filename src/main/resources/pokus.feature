@@ -15,3 +15,12 @@
      And toto je nejaka akcia
      Then overenie vysledku
 
+   Scenario: Kalkulacka - sucet dvoch cisel
+     Given uzivatel ma dva zadanych cisla 5 a 8
+     When uzivatel sucte tieto dva cisla
+     Then uzivatel vidi na kalkulacke vysledok 13
+
+   Scenario: Kalkulacka - deleni dvou cisel
+     Given Uzivatel ma zadany dve cisla 10 a 2
+     When Uzivatel vydeli tato dve cisla
+     Then Uzivatel vidi na kalkulacce vysledek 5
