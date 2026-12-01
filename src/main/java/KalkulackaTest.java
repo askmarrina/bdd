@@ -10,18 +10,18 @@ public class KalkulackaTest {
     int druCislo;
     int vypoctenyVysledok;
 
-    @Given("uzivatel ma dva zadanych cisla {int} a {int}")
+    @Given("Uzivatel ma zadany dve cisla {int} a {int}")
     public void uzivatelMaDvaZadanychCislaA(int prveCislo, int druheCislo) {
         prvCislo = prveCislo;
         druCislo = druheCislo;
     }
 
-    @When("uzivatel sucte tieto dva cisla")
+    @When("Uzivatel sucte tieto dva cisla")
     public void uzivatelScitaDveCisla() {
         vypoctenyVysledok = prvCislo + druCislo;
     }
 
-    @Then("uzivatel vidi na kalkulacke vysledok {int}")
+    @Then("Uzivatel vidi na kalkulacce vysledek {int}")
     public void uzivatelVidiNaKalkulackeVysledok(int predpokladanyVysledok) {
         assertEquals(predpokladanyVysledok, vypoctenyVysledok);
     }

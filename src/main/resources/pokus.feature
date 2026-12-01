@@ -16,11 +16,22 @@
      Then overenie vysledku
 
    Scenario: Kalkulacka - sucet dvoch cisel
-     Given uzivatel ma dva zadanych cisla 5 a 8
-     When uzivatel sucte tieto dva cisla
-     Then uzivatel vidi na kalkulacke vysledok 13
+     Given Uzivatel ma zadany dve cisla 5 a 8
+     When Uzivatel sucte tieto dva cisla
+     Then Uzivatel vidi na kalkulacce vysledek 13
 
    Scenario: Kalkulacka - deleni dvou cisel
      Given Uzivatel ma zadany dve cisla 10 a 2
      When Uzivatel vydeli tato dve cisla
      Then Uzivatel vidi na kalkulacce vysledek 5
+
+   Scenario Outline: Kalkulacka - vice scenaru
+     Given Uzivatel ma zadany dve cisla <prvniCislo> a <druheCislo>
+     When Uzivatel sucte tieto dva cisla
+     Then Uzivatel vidi na kalkulacce vysledek <vysledek>
+
+     Examples:
+     | prvniCislo | druheCislo | vysledek |
+     | 5          | 8          | 13       |
+     | 500        | 234        | 734      |
+
